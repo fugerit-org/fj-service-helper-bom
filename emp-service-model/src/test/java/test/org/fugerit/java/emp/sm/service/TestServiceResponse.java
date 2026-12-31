@@ -17,6 +17,15 @@ import org.junit.jupiter.api.Test;
 class TestServiceResponse {
 
 	@Test
+	void testServiceResponseAlt() {
+		ServiceResponse response = new ServiceResponse();
+		response.addAllBySeverity( ServiceMessage.newMessage(  "1", ServiceMessage.Severity.INFO, "test info 1" ) );
+		response.addAllBySeverity( ServiceMessage.newMessage(  "2", ServiceMessage.Severity.INFO, "test info 2" ) );
+		response.addAllBySeverity( ServiceMessage.newMessage(  "3", ServiceMessage.Severity.INFO, "test info 3" ) );
+		Assertions.assertNotNull( response.getInfos() );
+	}
+
+	@Test
 	void testServiceResponse() {
 		ServiceResponse response = new ServiceResponse();
 		ServiceResponseHelper.addAllBySeverity( response,
