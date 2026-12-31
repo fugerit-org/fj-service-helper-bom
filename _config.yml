@@ -1,0 +1,37 @@
+# GitHub Pages (Jekyll) configuration for fj-service-helper-bom
+# Enable in GitHub: Settings -> Pages -> Source: Deploy from a branch -> Branch: main / (root)
+
+title: fj-service-helper-bom
+description: Project helper for service component abstraction
+theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+
+relative_links:
+  enabled: true
+  collections: true
+
+readme_index:
+  enabled: true
+  remove_originals: true
+  with_frontmatter: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - pom.xml
+  - "**/pom.xml"
+  - "*.versionsBackup"
+  - "**/*.versionsBackup"
+  - "**/src/"
+  - "**/target/"
+  - LICENSE
+  - CODE_OF_CONDUCT.md
+  - CHANGELOG.md
+  - "**/CHANGELOG.md"

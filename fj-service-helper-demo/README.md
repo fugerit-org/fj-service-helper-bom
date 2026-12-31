@@ -9,7 +9,7 @@ Sample quarkus demo application for Fugerit Service Helper Collection
 `mvn quarkus:dev`
 
 Requirements :
-- Java 11+
+- Java 17+
 - Maven 3.9+
 
 [quarkus dev ui](http://localhost:8080/q/dev-ui/extensions)
